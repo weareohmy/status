@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T22:12:16.413Z",
+  "generatedAt": "2026-11-30T22:14:40.986Z",
   "providers": {
     "datocms": {
       "source": "https://status.datocms.com/api/component-status?days=60",
-      "fetchedAt": "2026-11-30T22:12:16.413Z",
+      "fetchedAt": "2026-11-30T22:14:40.986Z",
       "ok": true,
       "httpStatus": 200,
       "error": null,
@@ -22,7 +22,7 @@
         {
           "id": "assets",
           "name": "Assets CDN",
-          "status": "operational"
+          "status": "unknown"
         },
         {
           "id": "administrativeAreas",
@@ -43,7 +43,7 @@
     },
     "netlify": {
       "source": "https://www.netlifystatus.com/api/v2/summary.json",
-      "fetchedAt": "2026-11-30T22:12:16.413Z",
+      "fetchedAt": "2026-11-30T22:14:40.986Z",
       "ok": true,
       "httpStatus": 200,
       "error": null,
