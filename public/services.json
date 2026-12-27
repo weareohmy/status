@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-27T14:47:29.266Z",
+  "generatedAt": "2026-12-27T14:53:48.863Z",
   "providers": {
     "datocms": {
       "source": "https://status.datocms.com/api/component-status?days=60",
-      "fetchedAt": "2026-12-27T14:47:29.266Z",
+      "fetchedAt": "2026-12-27T14:53:48.863Z",
       "ok": true,
       "httpStatus": 200,
       "error": null,
@@ -43,7 +43,7 @@
     },
     "netlify": {
       "source": "https://www.netlifystatus.com/api/v2/summary.json",
-      "fetchedAt": "2026-12-27T14:47:29.266Z",
+      "fetchedAt": "2026-12-27T14:53:48.863Z",
       "ok": true,
       "httpStatus": 200,
       "error": null,
