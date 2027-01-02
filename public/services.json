@@ -1,49 +1,18 @@
 {
-  "generatedAt": "2027-01-02T17:16:56.690Z",
+  "generatedAt": "2027-01-02T17:22:41.874Z",
   "providers": {
     "datocms": {
       "source": "https://status.datocms.com/api/component-status?days=60",
-      "fetchedAt": "2027-01-02T17:16:56.690Z",
-      "ok": true,
-      "httpStatus": 200,
-      "error": null,
-      "summary": "operational",
-      "components": [
-        {
-          "id": "cda",
-          "name": "Content Delivery API",
-          "status": "operational"
-        },
-        {
-          "id": "cma",
-          "name": "Content Management API",
-          "status": "operational"
-        },
-        {
-          "id": "assets",
-          "name": "Assets CDN",
-          "status": "operational"
-        },
-        {
-          "id": "administrativeAreas",
-          "name": "Projects administrative interface",
-          "status": "operational"
-        },
-        {
-          "id": "dashboard",
-          "name": "Account dashboard interface",
-          "status": "operational"
-        },
-        {
-          "id": "site",
-          "name": "Website",
-          "status": "operational"
-        }
-      ]
+      "fetchedAt": "2027-01-02T17:22:41.874Z",
+      "ok": false,
+      "httpStatus": null,
+      "error": "TypeError: fetch failed",
+      "summary": "unknown",
+      "components": []
     },
     "netlify": {
       "source": "https://www.netlifystatus.com/api/v2/summary.json",
-      "fetchedAt": "2027-01-02T17:16:56.690Z",
+      "fetchedAt": "2027-01-02T17:22:41.874Z",
       "ok": true,
       "httpStatus": 200,
       "error": null,
@@ -53,7 +22,7 @@
         {
           "id": "8cw12qpb2n72",
           "name": "High-Performance Edge Network",
-          "status": "degraded"
+          "status": "operational"
         },
         {
           "id": "l65dl1552383",
