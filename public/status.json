@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T19:21:32.303Z",
+  "generatedAt": "2027-01-02T19:24:36.993Z",
   "sites": {
     "ohmy": {
       "meta": {
@@ -9,7 +9,7 @@
       "http": {
         "ok": true,
         "status": 200,
-        "ms": 476,
+        "ms": 269,
         "error": null
       },
       "ssl": {
@@ -48,7 +48,7 @@
       "http": {
         "ok": true,
         "status": 200,
-        "ms": 288,
+        "ms": 67,
         "error": null
       },
       "ssl": {
@@ -87,15 +87,14 @@
       "http": {
         "ok": true,
         "status": 200,
-        "ms": 708,
+        "ms": 134,
         "error": null
       },
       "ssl": {
-        "ok": true,
-        "expiresAt": "2027-03-23T20:03:49.000Z",
-        "daysLeft": 81,
-        "issuer": "Let's Encrypt",
-        "subject": "www.currentvehicles.com"
+        "ok": false,
+        "expiresAt": null,
+        "daysLeft": null,
+        "error": "AggregateError"
       },
       "domain": {
         "ok": true,
@@ -126,7 +125,7 @@
       "http": {
         "ok": true,
         "status": 200,
-        "ms": 166,
+        "ms": 363,
         "error": null
       },
       "ssl": {
@@ -146,8 +145,8 @@
         "ok": true,
         "cname": "rbb-website.netlify.app",
         "a": [
-          "18.208.88.157",
-          "98.84.224.111"
+          "98.84.224.111",
+          "18.208.88.157"
         ],
         "rootA": [
           "75.2.60.5"
@@ -165,14 +164,15 @@
       "http": {
         "ok": true,
         "status": 200,
-        "ms": 421,
+        "ms": 47,
         "error": null
       },
       "ssl": {
-        "ok": false,
-        "expiresAt": null,
-        "daysLeft": null,
-        "error": "AggregateError"
+        "ok": true,
+        "expiresAt": "2027-03-09T15:34:00.000Z",
+        "daysLeft": 66,
+        "issuer": "Let's Encrypt",
+        "subject": "www.sonder-mr.com"
       },
       "domain": {
         "ok": true,
@@ -204,7 +204,7 @@
       "http": {
         "ok": true,
         "status": 200,
-        "ms": 176,
+        "ms": 98,
         "error": null
       },
       "ssl": {
@@ -241,10 +241,10 @@
         "url": "https://www.pikl.com"
       },
       "http": {
-        "ok": true,
-        "status": 200,
-        "ms": 541,
-        "error": null
+        "ok": false,
+        "status": null,
+        "ms": null,
+        "error": "TypeError: fetch failed"
       },
       "ssl": {
         "ok": true,
@@ -263,8 +263,8 @@
         "ok": true,
         "cname": "pikl-website.netlify.app",
         "a": [
-          "18.208.88.157",
-          "98.84.224.111"
+          "98.84.224.111",
+          "18.208.88.157"
         ],
         "rootA": [
           "75.2.60.5"
@@ -282,7 +282,7 @@
       "http": {
         "ok": true,
         "status": 200,
-        "ms": 362,
+        "ms": 148,
         "error": null
       },
       "ssl": {
@@ -302,8 +302,8 @@
         "ok": true,
         "cname": "kosign-website.netlify.app",
         "a": [
-          "18.208.88.157",
-          "98.84.224.111"
+          "98.84.224.111",
+          "18.208.88.157"
         ],
         "rootA": [
           "75.2.60.5"
