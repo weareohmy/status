@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T17:51:27.515Z",
+  "generatedAt": "2027-01-02T17:56:49.085Z",
   "sites": {
     "ohmy": {
       "meta": {
@@ -7,10 +7,10 @@
         "url": "https://www.ohmy.studio"
       },
       "http": {
-        "ok": true,
-        "status": 200,
-        "ms": 397,
-        "error": null
+        "ok": false,
+        "status": null,
+        "ms": null,
+        "error": "TypeError: fetch failed"
       },
       "ssl": {
         "ok": true,
@@ -46,17 +46,16 @@
         "url": "https://www.noteworthy.co.uk"
       },
       "http": {
-        "ok": true,
-        "status": 200,
-        "ms": 355,
-        "error": null
+        "ok": false,
+        "status": null,
+        "ms": null,
+        "error": "TypeError: fetch failed"
       },
       "ssl": {
-        "ok": true,
-        "expiresAt": "2027-03-19T20:13:47.000Z",
-        "daysLeft": 77,
-        "issuer": "Let's Encrypt",
-        "subject": "www.noteworthy.co.uk"
+        "ok": false,
+        "expiresAt": null,
+        "daysLeft": null,
+        "error": "AggregateError"
       },
       "domain": {
         "ok": true,
@@ -87,7 +86,7 @@
       "http": {
         "ok": true,
         "status": 200,
-        "ms": 322,
+        "ms": 555,
         "error": null
       },
       "ssl": {
@@ -107,8 +106,8 @@
         "ok": true,
         "cname": "current-website-production.netlify.app",
         "a": [
-          "98.84.224.111",
-          "18.208.88.157"
+          "18.208.88.157",
+          "98.84.224.111"
         ],
         "rootA": [
           "75.2.60.5"
@@ -126,15 +125,14 @@
       "http": {
         "ok": true,
         "status": 200,
-        "ms": 218,
+        "ms": 385,
         "error": null
       },
       "ssl": {
-        "ok": true,
-        "expiresAt": "2027-02-15T06:24:42.000Z",
-        "daysLeft": 44,
-        "issuer": "Let's Encrypt",
-        "subject": "www.rbbecon.com"
+        "ok": false,
+        "expiresAt": null,
+        "daysLeft": null,
+        "error": "AggregateError"
       },
       "domain": {
         "ok": true,
@@ -146,8 +144,8 @@
         "ok": true,
         "cname": "rbb-website.netlify.app",
         "a": [
-          "18.208.88.157",
-          "98.84.224.111"
+          "98.84.224.111",
+          "18.208.88.157"
         ],
         "rootA": [
           "75.2.60.5"
@@ -165,7 +163,7 @@
       "http": {
         "ok": true,
         "status": 200,
-        "ms": 494,
+        "ms": 275,
         "error": null
       },
       "ssl": {
@@ -205,7 +203,7 @@
       "http": {
         "ok": true,
         "status": 200,
-        "ms": 551,
+        "ms": 106,
         "error": null
       },
       "ssl": {
@@ -242,10 +240,10 @@
         "url": "https://www.pikl.com"
       },
       "http": {
-        "ok": true,
-        "status": 200,
-        "ms": 683,
-        "error": null
+        "ok": false,
+        "status": null,
+        "ms": null,
+        "error": "TypeError: fetch failed"
       },
       "ssl": {
         "ok": true,
@@ -283,7 +281,7 @@
       "http": {
         "ok": true,
         "status": 200,
-        "ms": 463,
+        "ms": 334,
         "error": null
       },
       "ssl": {
