@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T15:51:46.564Z",
+  "generatedAt": "2027-01-02T15:54:11.087Z",
   "sites": {
     "ohmy": {
       "meta": {
@@ -9,14 +9,15 @@
       "http": {
         "ok": true,
         "status": 200,
-        "ms": 1677,
+        "ms": 377,
         "error": null
       },
       "ssl": {
-        "ok": false,
-        "expiresAt": null,
-        "daysLeft": null,
-        "error": "AggregateError"
+        "ok": true,
+        "expiresAt": "2027-03-10T16:04:00.000Z",
+        "daysLeft": 68,
+        "issuer": "Let's Encrypt",
+        "subject": "www.ohmy.studio"
       },
       "domain": {
         "ok": true,
@@ -28,8 +29,8 @@
         "ok": true,
         "cname": "ohmy-website-v4.netlify.app",
         "a": [
-          "18.208.88.157",
-          "98.84.224.111"
+          "98.84.224.111",
+          "18.208.88.157"
         ],
         "rootA": [
           "104.198.14.52"
@@ -47,7 +48,7 @@
       "http": {
         "ok": true,
         "status": 200,
-        "ms": 154,
+        "ms": 542,
         "error": null
       },
       "ssl": {
@@ -86,7 +87,7 @@
       "http": {
         "ok": true,
         "status": 200,
-        "ms": 157,
+        "ms": 332,
         "error": null
       },
       "ssl": {
@@ -106,8 +107,8 @@
         "ok": true,
         "cname": "current-website-production.netlify.app",
         "a": [
-          "98.84.224.111",
-          "18.208.88.157"
+          "18.208.88.157",
+          "98.84.224.111"
         ],
         "rootA": [
           "75.2.60.5"
@@ -125,7 +126,7 @@
       "http": {
         "ok": true,
         "status": 200,
-        "ms": 133,
+        "ms": 88,
         "error": null
       },
       "ssl": {
@@ -164,7 +165,7 @@
       "http": {
         "ok": true,
         "status": 200,
-        "ms": 204,
+        "ms": 381,
         "error": null
       },
       "ssl": {
@@ -188,8 +189,8 @@
           "18.208.88.157"
         ],
         "rootA": [
-          "99.83.231.61",
-          "75.2.60.5"
+          "75.2.60.5",
+          "99.83.231.61"
         ],
         "cnameValid": true,
         "rootValid": true,
@@ -204,7 +205,7 @@
       "http": {
         "ok": true,
         "status": 200,
-        "ms": 190,
+        "ms": 579,
         "error": null
       },
       "ssl": {
@@ -243,7 +244,7 @@
       "http": {
         "ok": true,
         "status": 200,
-        "ms": 479,
+        "ms": 659,
         "error": null
       },
       "ssl": {
@@ -282,7 +283,7 @@
       "http": {
         "ok": true,
         "status": 200,
-        "ms": 342,
+        "ms": 295,
         "error": null
       },
       "ssl": {
@@ -302,8 +303,8 @@
         "ok": true,
         "cname": "kosign-website.netlify.app",
         "a": [
-          "98.84.224.111",
-          "18.208.88.157"
+          "18.208.88.157",
+          "98.84.224.111"
         ],
         "rootA": [
           "75.2.60.5"
